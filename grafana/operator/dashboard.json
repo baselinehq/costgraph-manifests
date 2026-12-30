@@ -97,7 +97,7 @@
           "showLineNumbers": false,
           "showMiniMap": false
         },
-        "content": "# Costgraph\n\nCostgraph is the foundational \"Data Driven FinOps for Modern Infrastructure\" solution to enterprise teams.\n\nCheck out the product at [costgraph.baselinehq.cloud](https://costgraph.baselinehq.cloud) and the docs at [docs.baselinehq.cloud](https://docs.baselinehq.cloud).\n\n## What does this dashboard offer?\n\nThis dashboard offers an aggregate look at the metrics costgraph provides, this crosses metrics for\n- costs \n- rightsizings\n- usage \n- resource breakdown",
+        "content": "# Costgraph\n\nCostGraph is the verification layer for infrastructure.\n\nCheck out the product at [costgraph.baselinehq.cloud](https://costgraph.baselinehq.cloud) and the docs at [docs.baselinehq.cloud](https://docs.baselinehq.cloud).\n\n## What does this dashboard offer?\n\nThis dashboard offers an aggregate look at the metrics costgraph provides, this crosses metrics for\n- costs \n- rightsizings\n- usage \n- resource breakdown",
         "mode": "markdown"
       },
       "pluginVersion": "11.5.2",
